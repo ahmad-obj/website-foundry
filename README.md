@@ -8,6 +8,8 @@ A Codex skill for taking a website brief through research, design, implementatio
 
 The default opening works without operating the artwork. Visual ambition and motion intensity are independent of whether the hero needs an input.
 
+**Also available on [Agensi](https://www.agensi.io/skills/website-foundry).**
+
 ## Choose the workflow
 
 | Fast | Full |

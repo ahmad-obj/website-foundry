@@ -6,7 +6,11 @@ A Codex skill for taking a website brief through research, design, implementatio
 
 ## **[Download from Agensi](https://www.agensi.io/skills/website-foundry)**
 
-[Earlier portfolio trial with an interactive specimen](assets/preview.png)
+Even less capable AI models can produce beautiful, deployable websites with the right workflow. Here are a few examples:
+
+- **[Fusion Wok — DeepSeek V4.1 Flash](https://fusion-wok-2.vercel.app/)** — built from a single prompt.
+- **[Fusion Wok — Helium](https://fusion-wok-1.vercel.app/)**
+- **[Weberaise](https://weberaise.manbtd0.workers.dev/)**
 
 The default opening works without operating the artwork. Visual ambition and motion intensity are independent of whether the hero needs an input.
 
@@ -51,3 +55,7 @@ If a working system Chromium exists, audit.py can use it via --browser. Use the 
 - [Verification requirements and design history](references/proof.md)
 
 For an interrupted run give the next session the study path. Full runs use run.py status. Fast runs resume from study.md and options.json. Use a fresh directory for a separate commission. Existing v2 studies need new audit evidence and built.json to finish under v3. Keep earlier records. The skill needs an active agent and available tools. Ratings express a reviewer’s judgment. Browser reports establish specific observations.
+
+## Credits
+
+Website Foundry is a fork of [dopedesign](https://github.com/cheesesocrates/dopedesign) by [cheesesocrates](https://github.com/cheesesocrates). Full credit to the original creator for the foundation and design philosophy behind this project.

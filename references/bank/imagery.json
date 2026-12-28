@@ -1,0 +1,71 @@
+[
+  {
+    "id": "imagery.studio-lit",
+    "summary": "Real products photographed with studio light on a calm ground: high contrast, real shadows, nothing staged as lifestyle.",
+    "how": "Shoot or source real photos; image sequences for turns.",
+    "fits": [
+      "product-launch",
+      "ecommerce-d2c",
+      "wellness",
+      "game-entertainment",
+      "fashion-beauty"
+    ]
+  },
+  {
+    "id": "imagery.product-ui",
+    "summary": "The product's own interface, rebuilt in HTML or recorded, shown working, as the main picture.",
+    "how": "Rebuild in HTML when a cursor will drive it; record when it is dense.",
+    "fits": [
+      "saas",
+      "ai-product",
+      "fintech",
+      "mobile-app"
+    ]
+  },
+  {
+    "id": "imagery.hand-drawn",
+    "summary": "Custom drawings and characters made for the brand, that move: they draw themselves in, wave, walk.",
+    "how": "SVG with stroke draw-in, Lottie for loops.",
+    "fits": [
+      "food-drink",
+      "education-culture",
+      "editorial",
+      "ecommerce-d2c",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "imagery.film",
+    "summary": "Real footage of the work or the world, full-bleed and looping, carrying the screen.",
+    "how": "Muted, inline, posters, paused off screen, under 3 MB per loop.",
+    "fits": [
+      "portfolio",
+      "fashion-beauty",
+      "agency-studio",
+      "event",
+      "saas",
+      "food-drink"
+    ]
+  },
+  {
+    "id": "imagery.chrome-material",
+    "summary": "Letters or marks rendered as a real material (chrome, glass, metal), lit and reflecting, as the main image.",
+    "how": "A chrome wordmark (WebGL canvases plus SVG displacement) or one metal label. One object only; never as decoration around other content.",
+    "fits": [
+      "agency-studio",
+      "brand-identity",
+      "portfolio",
+      "event"
+    ]
+  },
+  {
+    "id": "imagery.diagram",
+    "summary": "A labelled original diagram with a text equivalent.",
+    "fits": []
+  },
+  {
+    "id": "imagery.documentary",
+    "summary": "A subject in use at its real scale, with caption and provenance.",
+    "fits": []
+  }
+]

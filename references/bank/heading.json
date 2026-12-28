@@ -1,0 +1,96 @@
+[
+  {
+    "id": "heading.line-mask",
+    "summary": "Lines rise from a mask (yPercent 110 to 0), 900-1100ms.",
+    "fits": [
+      "agency-studio",
+      "ai-product",
+      "ecommerce-d2c",
+      "fashion-beauty",
+      "fintech",
+      "mobile-app",
+      "portfolio",
+      "product-launch",
+      "saas"
+    ]
+  },
+  {
+    "id": "heading.char-tilt",
+    "summary": "Chars rise with a slight rotate (6deg) and settle to 0. The tilt is motion only: the resting heading is level.",
+    "fits": [
+      "agency-studio",
+      "brand-identity",
+      "ecommerce-d2c",
+      "event",
+      "food-drink",
+      "game-entertainment",
+      "mobile-app"
+    ],
+    "loud": true
+  },
+  {
+    "id": "heading.blur-focus",
+    "summary": "Words come from blur(12px) and low opacity into focus; for soft voices.",
+    "fits": [
+      "ai-product",
+      "fashion-beauty",
+      "wellness"
+    ]
+  },
+  {
+    "id": "heading.axis-sweep",
+    "summary": "The weight or width axis sweeps across the line as it enters.",
+    "fits": [
+      "brand-identity",
+      "event",
+      "web3-crypto",
+      "saas"
+    ]
+  },
+  {
+    "id": "heading.wipe",
+    "summary": "A clip-path wipe in the reading direction, sometimes with a colour bar ahead of it.",
+    "fits": [
+      "agency-studio",
+      "editorial",
+      "education-culture",
+      "food-drink",
+      "portfolio",
+      "product-launch",
+      "saas"
+    ]
+  },
+  {
+    "id": "heading.scrub-ink",
+    "summary": "Words start pale and darken one by one as you scroll through them (tied to scroll, not time).",
+    "fits": [
+      "editorial",
+      "education-culture",
+      "fintech",
+      "saas",
+      "wellness"
+    ]
+  },
+  {
+    "id": "heading.scramble",
+    "summary": "Chars resolve from random glyphs; short lines only.",
+    "fits": [
+      "ai-product",
+      "web3-crypto"
+    ],
+    "loud": true
+  },
+  {
+    "id": "heading.set",
+    "summary": "No entry: headings are simply there, and the headline object or the signature moment does the work.",
+    "fits": [
+      "editorial",
+      "game-entertainment",
+      "portfolio"
+    ],
+    "requires_any": [
+      "voice.still",
+      "frame.paper"
+    ]
+  }
+]

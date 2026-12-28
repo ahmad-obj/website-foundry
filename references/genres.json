@@ -1,0 +1,265 @@
+{
+  "saas": {
+    "title": "Software and developer tools",
+    "base": "saas",
+    "layouts": [
+      "demo-stage",
+      "sticky-split",
+      "docs-index",
+      "before-after",
+      "console-first",
+      "use-case-switch",
+      "proof-spine"
+    ]
+  },
+  "ai-product": {
+    "title": "AI tools",
+    "base": "ai-product",
+    "layouts": [
+      "before-after",
+      "demo-stage",
+      "use-case-switch",
+      "dual-reading"
+    ]
+  },
+  "product-launch": {
+    "title": "Physical product launch",
+    "base": "product-launch",
+    "layouts": [
+      "pinned-stage",
+      "chapters",
+      "before-after",
+      "itinerary",
+      "cutaway"
+    ]
+  },
+  "ecommerce-d2c": {
+    "title": "Retail and direct commerce",
+    "base": "ecommerce-d2c",
+    "layouts": [
+      "directory",
+      "task-path",
+      "field-guide",
+      "counter"
+    ]
+  },
+  "food-drink": {
+    "title": "Restaurants and food brands",
+    "base": "food-drink",
+    "layouts": [
+      "itinerary",
+      "field-guide",
+      "task-path",
+      "directory",
+      "counter"
+    ]
+  },
+  "fashion-beauty": {
+    "title": "Fashion and beauty",
+    "base": "fashion-beauty",
+    "layouts": [
+      "one-ratio",
+      "directory",
+      "sub-sites",
+      "contact-print"
+    ]
+  },
+  "portfolio": {
+    "title": "Individual portfolio",
+    "base": "portfolio",
+    "layouts": [
+      "sub-sites",
+      "one-ratio",
+      "field-guide",
+      "contact-print"
+    ]
+  },
+  "agency-studio": {
+    "title": "Agency and studio",
+    "base": "agency-studio",
+    "layouts": [
+      "sub-sites",
+      "directory",
+      "one-ratio",
+      "contact-print"
+    ]
+  },
+  "editorial": {
+    "title": "Publication and long read",
+    "base": "editorial",
+    "layouts": [
+      "long-read",
+      "field-guide",
+      "directory",
+      "dual-reading"
+    ]
+  },
+  "event": {
+    "title": "Festivals and conferences",
+    "base": "event",
+    "layouts": [
+      "itinerary",
+      "directory",
+      "chapters",
+      "counter"
+    ]
+  },
+  "fintech": {
+    "title": "Finance and investment",
+    "base": "fintech",
+    "layouts": [
+      "before-after",
+      "task-path",
+      "docs-index",
+      "proof-spine"
+    ]
+  },
+  "web3-crypto": {
+    "title": "Protocols and decentralized services",
+    "base": "web3-crypto",
+    "layouts": [
+      "docs-index",
+      "chapters",
+      "field-guide"
+    ]
+  },
+  "wellness": {
+    "title": "Wellness and health services",
+    "base": "wellness",
+    "layouts": [
+      "itinerary",
+      "task-path",
+      "field-guide"
+    ]
+  },
+  "mobile-app": {
+    "title": "Mobile application marketing",
+    "base": "mobile-app",
+    "layouts": [
+      "demo-stage",
+      "before-after",
+      "task-path",
+      "cutaway"
+    ]
+  },
+  "education-culture": {
+    "title": "Learning and cultural programs",
+    "base": "education-culture",
+    "layouts": [
+      "field-guide",
+      "chapters",
+      "itinerary",
+      "dual-reading"
+    ]
+  },
+  "game-entertainment": {
+    "title": "Game and entertainment marketing",
+    "base": "game-entertainment",
+    "layouts": [
+      "chapters",
+      "before-after",
+      "field-guide",
+      "cutaway"
+    ]
+  },
+  "brand-identity": {
+    "title": "Brand identity",
+    "base": "brand-identity",
+    "layouts": [
+      "chapters",
+      "field-guide",
+      "one-ratio",
+      "contact-print"
+    ]
+  },
+  "local-service": {
+    "title": "Local services and trades",
+    "base": "food-drink",
+    "layouts": [
+      "task-path",
+      "directory",
+      "field-guide"
+    ]
+  },
+  "hospitality": {
+    "title": "Travel and accommodation",
+    "base": "fashion-beauty",
+    "layouts": [
+      "directory",
+      "itinerary",
+      "before-after",
+      "counter"
+    ]
+  },
+  "architecture": {
+    "title": "Architecture and interiors",
+    "base": "portfolio",
+    "layouts": [
+      "field-guide",
+      "one-ratio",
+      "directory",
+      "contact-print",
+      "cutaway"
+    ]
+  },
+  "real-estate": {
+    "title": "Property discovery",
+    "base": "ecommerce-d2c",
+    "layouts": [
+      "directory",
+      "task-path",
+      "field-guide",
+      "cutaway"
+    ]
+  },
+  "nonprofit": {
+    "title": "Nonprofit and public campaigns",
+    "base": "education-culture",
+    "layouts": [
+      "itinerary",
+      "chapters",
+      "long-read",
+      "dual-reading"
+    ]
+  },
+  "docs": {
+    "title": "Documentation and knowledge bases",
+    "base": "saas",
+    "layouts": [
+      "docs-index",
+      "directory",
+      "task-path",
+      "proof-spine"
+    ]
+  },
+  "marketplace": {
+    "title": "Two-sided marketplaces",
+    "base": "ecommerce-d2c",
+    "layouts": [
+      "directory",
+      "before-after",
+      "task-path",
+      "counter"
+    ]
+  },
+  "dashboard": {
+    "title": "Operational dashboards",
+    "base": "saas",
+    "layouts": [
+      "directory",
+      "task-path",
+      "before-after",
+      "proof-spine"
+    ]
+  },
+  "professional-services": {
+    "title": "Advisory and professional firms",
+    "base": "fintech",
+    "layouts": [
+      "field-guide",
+      "task-path",
+      "directory",
+      "proof-spine"
+    ]
+  }
+}

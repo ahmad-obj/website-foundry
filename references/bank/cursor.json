@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cursor.native",
+    "summary": "The system cursor; the pointer's job is done by hover states and one reactive element instead.",
+    "how": "No custom cursor. Required for SaaS dashboards, shops and anything with forms.",
+    "fits": [
+      "saas",
+      "fintech",
+      "ecommerce-d2c",
+      "editorial",
+      "education-culture",
+      "wellness",
+      "mobile-app",
+      "food-drink",
+      "ai-product"
+    ]
+  },
+  {
+    "id": "cursor.dot-lag",
+    "summary": "A small solid dot follows the pointer a beat behind and inverts what it passes over; it grows into a ring over links.",
+    "how": "12px dot, `mix-blend-mode: difference`, lerp ~0.15 per frame (~150ms lag); scales to 40-60px over links (300ms, expo.out). Hard edge, no glow. Hidden on touch.",
+    "fits": [
+      "agency-studio",
+      "portfolio",
+      "brand-identity",
+      "fashion-beauty",
+      "event"
+    ]
+  },
+  {
+    "id": "cursor.label",
+    "summary": "Over media the cursor becomes a short word (View, Play, Soon, Drag) or a small sticker icon that tells you what a click will do.",
+    "how": "A 'Soon' or 'Visit' cursor, or a 'View' label in difference blend. Label pill 32-40px, appears with scale 0.6 to 1 over 250ms, follows at lerp 0.2.",
+    "fits": [
+      "portfolio",
+      "agency-studio",
+      "fashion-beauty",
+      "ecommerce-d2c",
+      "event"
+    ]
+  },
+  {
+    "id": "cursor.hold-ring",
+    "summary": "The cursor is a ring with a word ('HOLD'); pressing and holding fills it, and when it closes the action happens (open the collection, add to cart, next chapter).",
+    "how": "Ring follows the pointer; on mousedown a stroke-dashoffset fill over 900-1200ms (linear), release before full rewinds (300ms); on completion a page transition. Touch: long-press.",
+    "fits": [
+      "fashion-beauty",
+      "ecommerce-d2c",
+      "event",
+      "game-entertainment"
+    ],
+    "pairs": [
+      "pattern.hold-to-act"
+    ]
+  }
+]

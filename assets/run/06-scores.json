@@ -1,0 +1,101 @@
+[
+  {
+    "id": "⟦concept⟧",
+    "gates": {
+      "requirements": false,
+      "truth": false,
+      "primary_path": false,
+      "access": false,
+      "assets": false,
+      "distinctness": false
+    },
+    "scores": {
+      "brief": 0,
+      "journey": 0,
+      "composition": 0,
+      "originality": 0,
+      "motion": 0,
+      "content": 0,
+      "inclusion": 0,
+      "delivery": 0
+    },
+    "evidence": {
+      "brief": "⟦reason and evidence location⟧",
+      "journey": "⟦reason and evidence location⟧",
+      "composition": "⟦reason and evidence location⟧",
+      "originality": "⟦reason and evidence location⟧",
+      "motion": "⟦reason and evidence location⟧",
+      "content": "⟦reason and evidence location⟧",
+      "inclusion": "⟦reason and evidence location⟧",
+      "delivery": "⟦reason and evidence location⟧"
+    },
+    "challenge": "⟦strongest objection⟧",
+    "comparison": "⟦specific comparison⟧"
+  },
+  {
+    "id": "⟦concept⟧",
+    "gates": {
+      "requirements": false,
+      "truth": false,
+      "primary_path": false,
+      "access": false,
+      "assets": false,
+      "distinctness": false
+    },
+    "scores": {
+      "brief": 0,
+      "journey": 0,
+      "composition": 0,
+      "originality": 0,
+      "motion": 0,
+      "content": 0,
+      "inclusion": 0,
+      "delivery": 0
+    },
+    "evidence": {
+      "brief": "⟦reason and evidence location⟧",
+      "journey": "⟦reason and evidence location⟧",
+      "composition": "⟦reason and evidence location⟧",
+      "originality": "⟦reason and evidence location⟧",
+      "motion": "⟦reason and evidence location⟧",
+      "content": "⟦reason and evidence location⟧",
+      "inclusion": "⟦reason and evidence location⟧",
+      "delivery": "⟦reason and evidence location⟧"
+    },
+    "challenge": "⟦strongest objection⟧",
+    "comparison": "⟦specific comparison⟧"
+  },
+  {
+    "id": "⟦concept⟧",
+    "gates": {
+      "requirements": false,
+      "truth": false,
+      "primary_path": false,
+      "access": false,
+      "assets": false,
+      "distinctness": false
+    },
+    "scores": {
+      "brief": 0,
+      "journey": 0,
+      "composition": 0,
+      "originality": 0,
+      "motion": 0,
+      "content": 0,
+      "inclusion": 0,
+      "delivery": 0
+    },
+    "evidence": {
+      "brief": "⟦reason and evidence location⟧",
+      "journey": "⟦reason and evidence location⟧",
+      "composition": "⟦reason and evidence location⟧",
+      "originality": "⟦reason and evidence location⟧",
+      "motion": "⟦reason and evidence location⟧",
+      "content": "⟦reason and evidence location⟧",
+      "inclusion": "⟦reason and evidence location⟧",
+      "delivery": "⟦reason and evidence location⟧"
+    },
+    "challenge": "⟦strongest objection⟧",
+    "comparison": "⟦specific comparison⟧"
+  }
+]

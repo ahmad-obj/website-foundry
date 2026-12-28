@@ -1,0 +1,53 @@
+[
+  {
+    "id": "colour.saturated-fields",
+    "summary": "Whole screens in one strong colour with giant type on top; the ground changes colour per chapter.",
+    "how": "Hard cuts or a scrubbed crossfade between grounds; type in one ink.",
+    "fits": [
+      "event",
+      "brand-identity",
+      "agency-studio",
+      "portfolio",
+      "fintech"
+    ]
+  },
+  {
+    "id": "colour.one-accent",
+    "summary": "A neutral ground and ink with exactly one accent colour used for the action and the moving thing.",
+    "how": "The accent marks the signature moment and the main button only.",
+    "fits": [
+      "saas",
+      "ai-product",
+      "fintech",
+      "mobile-app",
+      "portfolio",
+      "wellness"
+    ]
+  },
+  {
+    "id": "colour.brand-gradient",
+    "summary": "One gradient that belongs to the brand (rainbow, chrome, sunset) used as a material on a few objects and the payoff, never as a background wash.",
+    "how": "Gradient tiles, chrome letters, a full-spectrum footer. Broad bands with hard steps or a slow shader; never a soft glow.",
+    "fits": [
+      "agency-studio",
+      "web3-crypto",
+      "fintech",
+      "brand-identity",
+      "event"
+    ]
+  },
+  {
+    "id": "colour.per-item",
+    "summary": "Each book, product or project brings its own colour, and the page takes it on as that item comes forward.",
+    "how": "A book, a story or a project tile brings its own ground. Crossfade the ground over 400-600ms or scrub it.",
+    "fits": [
+      "editorial",
+      "portfolio",
+      "ecommerce-d2c",
+      "food-drink"
+    ],
+    "pairs": [
+      "move.colour-per-item"
+    ]
+  }
+]

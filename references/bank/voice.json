@@ -1,0 +1,205 @@
+[
+  {
+    "id": "voice.snap",
+    "summary": "Quick, precise, confident; nothing lingers.",
+    "how": "Eases (0.32,0.72,0,1) and power3.out; 180-450ms; stagger 20-40ms.",
+    "fits": [
+      "ai-product",
+      "ecommerce-d2c",
+      "event",
+      "fintech",
+      "mobile-app",
+      "saas",
+      "web3-crypto"
+    ],
+    "conflicts": [
+      {
+        "id": "footer.drawn-scene",
+        "why": "slow self-drawing strokes break a snappy voice"
+      }
+    ]
+  },
+  {
+    "id": "voice.measured",
+    "summary": "Calm and exact: short opacity + 8-16px moves, no overshoot, nothing loops. Motion only where it explains something.",
+    "how": "Eases cubic-bezier(0.25,1,0.5,1) (quart out) and power2.out; 240-520ms; stagger 30-50ms; distance 8-16px; no scale over 1.02; hover 150-200ms.",
+    "fits": [
+      "saas",
+      "fintech",
+      "ai-product",
+      "education-culture"
+    ]
+  },
+  {
+    "id": "voice.settle",
+    "summary": "Native-app feel: critically damped springs, things slide into their real place and stop dead. Zero bounce.",
+    "how": "Springs with damping ratio 1 (CSS linear() from a damped spring, or GSAP 'expo.out' at 450-650ms); UI state changes animate layout (FLIP), not decoration; press scale .97.",
+    "fits": [
+      "saas",
+      "mobile-app",
+      "fintech",
+      "ai-product"
+    ]
+  },
+  {
+    "id": "voice.glide",
+    "summary": "Long smooth arrivals and a soft landing; the Lenis feel.",
+    "how": "Expo out (0.16,1,0.3,1); 800-1200ms; stagger 60-90ms.",
+    "fits": [
+      "agency-studio",
+      "ai-product",
+      "education-culture",
+      "fashion-beauty",
+      "portfolio",
+      "product-launch",
+      "wellness",
+      "saas"
+    ]
+  },
+  {
+    "id": "voice.liquid",
+    "summary": "Slow and breathing; things morph rather than move.",
+    "how": "sine.inOut, (0.45,0,0.55,1); 1.2-2s; long loops; little stagger.",
+    "fits": [
+      "fashion-beauty",
+      "wellness"
+    ],
+    "conflicts": [
+      {
+        "id": "hover.scramble",
+        "why": "glyph noise breaks a breathing voice"
+      },
+      {
+        "id": "heading.scramble",
+        "why": "glyph noise breaks a breathing voice"
+      },
+      {
+        "id": "heading.char-tilt",
+        "why": "playful bounce reads wrong in a slow voice"
+      },
+      {
+        "id": "footer.toy-pile",
+        "why": "thrown physics objects fight slow morphs"
+      }
+    ],
+    "loud": true
+  },
+  {
+    "id": "voice.mechanical",
+    "summary": "Stepped and exact, like gears or a flip clock; holds, then moves.",
+    "how": "steps(n), power4.inOut, hard stops; 300-600ms moves with 200-800ms holds.",
+    "fits": [
+      "fintech",
+      "game-entertainment",
+      "product-launch",
+      "saas"
+    ],
+    "pairs": [
+      "frame.grid",
+      "hover.axis"
+    ],
+    "conflicts": [
+      {
+        "id": "heading.blur-focus",
+        "why": "soft blur reads wrong in a machined voice"
+      },
+      {
+        "id": "heading.char-tilt",
+        "why": "playful tilt reads wrong in a machined voice"
+      }
+    ]
+  },
+  {
+    "id": "voice.physical",
+    "summary": "Weight, anticipation, overshoot and settle; things are dropped and thrown.",
+    "how": "back.out(1.2-1.7), springs, inertia; 600ms-1.8s by mass.",
+    "fits": [
+      "brand-identity",
+      "ecommerce-d2c",
+      "food-drink",
+      "game-entertainment",
+      "mobile-app"
+    ],
+    "pairs": [
+      "footer.toy-pile",
+      "footer.burst",
+      "hover.nudge"
+    ],
+    "loud": true
+  },
+  {
+    "id": "voice.kinetic-type",
+    "summary": "Letters are the actors: axes sweep, words swap, lines shear. Images stay still.",
+    "how": "power2.inOut, expo.out; 400-900ms; per char 12-25ms.",
+    "fits": [
+      "agency-studio",
+      "brand-identity",
+      "editorial",
+      "event",
+      "portfolio",
+      "web3-crypto"
+    ],
+    "pairs": [
+      "hover.axis",
+      "heading.axis-sweep"
+    ],
+    "loud": true
+  },
+  {
+    "id": "voice.hand-drawn",
+    "summary": "Wobble, boil (2-3 frame jitter) and strokes that write themselves; imperfect on purpose.",
+    "how": "steps(3) boil at 8-12fps, power1.inOut; 1-2.5s draws.",
+    "fits": [
+      "education-culture",
+      "food-drink"
+    ],
+    "pairs": [
+      "footer.drawn-scene",
+      "hover.underline-draw"
+    ],
+    "loud": true
+  },
+  {
+    "id": "voice.still",
+    "summary": "Almost no motion: hovers and one moment only. Contrast, type and colour carry the page.",
+    "how": "power2.out; 150-300ms.",
+    "fits": [
+      "editorial",
+      "game-entertainment",
+      "portfolio",
+      "product-launch",
+      "saas"
+    ],
+    "pairs": [
+      "footer.colophon",
+      "hover.wash",
+      "heading.set"
+    ],
+    "conflicts": [
+      {
+        "id": "footer.toy-pile",
+        "why": "a physics finale is not still"
+      },
+      {
+        "id": "footer.burst",
+        "why": "a burst finale is not still"
+      },
+      {
+        "id": "footer.overscroll",
+        "why": "a scrubbed overscroll is not still"
+      },
+      {
+        "id": "hover.scramble",
+        "why": "glyph noise is not still"
+      },
+      {
+        "id": "heading.scramble",
+        "why": "glyph noise is not still"
+      },
+      {
+        "id": "heading.char-tilt",
+        "why": "playful char motion is not still"
+      }
+    ]
+  }
+]

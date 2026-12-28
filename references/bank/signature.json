@@ -1,0 +1,192 @@
+[
+  {
+    "id": "signature.drop-pour",
+    "summary": "Something liquid falls slowly and lands on the page.",
+    "fits": [
+      "food-drink",
+      "fashion-beauty",
+      "ecommerce-d2c"
+    ]
+  },
+  {
+    "id": "signature.unfold",
+    "summary": "A label or package grows and unbends into the full-bleed hero.",
+    "fits": [
+      "ecommerce-d2c",
+      "food-drink"
+    ]
+  },
+  {
+    "id": "signature.time-passes",
+    "summary": "The scene moves through a day (light, sky, a timeline) as you scroll.",
+    "fits": [
+      "wellness",
+      "education-culture",
+      "product-launch"
+    ]
+  },
+  {
+    "id": "signature.object-per-item",
+    "summary": "Each item is an object; the page takes its colour as it comes forward.",
+    "fits": [
+      "editorial",
+      "portfolio",
+      "ecommerce-d2c"
+    ]
+  },
+  {
+    "id": "signature.liquid-wipe",
+    "summary": "A colour drains away to reveal a small world underneath.",
+    "fits": [
+      "education-culture"
+    ],
+    "loud": true
+  },
+  {
+    "id": "signature.fill-progress",
+    "summary": "The product fills with colour while the page loads or as you scroll.",
+    "fits": [
+      "fashion-beauty",
+      "product-launch"
+    ]
+  },
+  {
+    "id": "signature.scramble-to-text",
+    "summary": "A headline line resolves out of glyph noise.",
+    "fits": [
+      "ai-product",
+      "saas",
+      "web3-crypto"
+    ],
+    "loud": true
+  },
+  {
+    "id": "signature.word-swap",
+    "summary": "The last word of the headline swaps letter by letter between names.",
+    "fits": [
+      "saas",
+      "ai-product",
+      "brand-identity"
+    ]
+  },
+  {
+    "id": "signature.stacking",
+    "summary": "Sticky colour panels stack as chapters.",
+    "fits": [
+      "event",
+      "brand-identity"
+    ],
+    "conflicts": [
+      {
+        "id": "frame.stack",
+        "why": "the frame already is the stack; pick a different moment"
+      }
+    ]
+  },
+  {
+    "id": "signature.spatial-field",
+    "summary": "Drag or pan a field of cut-out objects.",
+    "fits": [
+      "fashion-beauty",
+      "ecommerce-d2c",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "signature.heavy-metaphor",
+    "summary": "Five heavy objects act out the product's promise (drop, settle into lanes, one is held).",
+    "fits": [
+      "saas",
+      "ai-product",
+      "fintech"
+    ]
+  },
+  {
+    "id": "signature.take-apart",
+    "summary": "A lit 3D product turns, explodes into labelled layers and reassembles with weight.",
+    "fits": [
+      "product-launch",
+      "ecommerce-d2c"
+    ]
+  },
+  {
+    "id": "signature.demo-on-art",
+    "summary": "A real app window plays on top of a painting or photograph.",
+    "fits": [
+      "saas",
+      "mobile-app"
+    ]
+  },
+  {
+    "id": "signature.comparison",
+    "summary": "Keep a common reference point and expose the meaningful difference.",
+    "fits": []
+  },
+  {
+    "id": "signature.receipt",
+    "summary": "Turn choices into a useful summary that visitors can keep.",
+    "fits": []
+  },
+  {
+    "id": "signature.annotation",
+    "summary": "One precise annotation explains the detail that determines the decision.",
+    "fits": []
+  },
+  {
+    "id": "signature.registration",
+    "summary": "Bring two distinct layers into alignment to reveal a third image.",
+    "how": "Draw the result first, split it into readable parts, then use a range with a snap-to-register button. Keep the aligned still for reduced motion.",
+    "fits": [
+      "brand-identity",
+      "portfolio",
+      "event",
+      "fashion-beauty"
+    ]
+  },
+  {
+    "id": "signature.thread",
+    "summary": "Follow one named piece of evidence through multiple states.",
+    "how": "Pin its identifier to the same visual edge. Let the visitor step through provenance and consequence. Include the full trail in a static list.",
+    "fits": [
+      "saas",
+      "docs",
+      "professional-services",
+      "nonprofit",
+      "fintech"
+    ]
+  },
+  {
+    "id": "signature.material-test",
+    "summary": "Demonstrate a material change under controlled conditions.",
+    "how": "Use a pair of authorized images aligned on a seam, or original illustrations clearly marked as schematic. A two-state light switch reveals the difference. Disable travel for reduced motion.",
+    "fits": [
+      "ecommerce-d2c",
+      "product-launch",
+      "fashion-beauty",
+      "architecture"
+    ]
+  },
+  {
+    "id": "signature.edition",
+    "summary": "Turn one source into multiple editorial treatments.",
+    "how": "Select a format and recompose the same short text for a spine, cover or spread. Animate the format edge over 320 ms while the reading copy stays still. Include a static set.",
+    "fits": [
+      "portfolio",
+      "editorial",
+      "education-culture",
+      "brand-identity"
+    ]
+  },
+  {
+    "id": "signature.keyhole",
+    "summary": "An actual threshold becomes a view into the next space.",
+    "how": "Anchor the opening in the original artwork. Expand a local mask from the door over 460 ms, then hold. A direct link bypasses the transition. Use a pair of stills on short screens.",
+    "fits": [
+      "game-entertainment",
+      "architecture",
+      "hospitality",
+      "real-estate"
+    ],
+    "loud": true
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "genre": "⟦genre slug⟧",
+  "motion": "⟦quiet, balanced or expressive⟧",
+  "pages": "⟦single or multi⟧",
+  "assets": [],
+  "seed": 1,
+  "prefer": [],
+  "exclude": [],
+  "apple": false,
+  "heritage": false,
+  "goal": null
+}

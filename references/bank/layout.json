@@ -1,0 +1,258 @@
+[
+  {
+    "id": "layout.one-idea-per-screen",
+    "summary": "Each screen says one thing in very large type with one picture or object; you scroll through statements, not through sections of cards.",
+    "how": "158-175px Tomato Grotesk lines, one per screen, with a video or Lottie beside it. 6-10 screens. Each screen's entry is different.",
+    "fits": [
+      "saas",
+      "web3-crypto",
+      "fintech",
+      "ai-product",
+      "mobile-app"
+    ],
+    "pairs": [
+      "move.big-text-low-load"
+    ]
+  },
+  {
+    "id": "layout.pinned-stage",
+    "summary": "One object holds the centre of the screen for several screens while the story changes around it.",
+    "how": "See scroll.pinned-chapters for the scroll mechanics. The object is the product (a phone, a badge, an app window) and the copy changes beside it.",
+    "fits": [
+      "saas",
+      "mobile-app",
+      "fintech",
+      "product-launch",
+      "wellness"
+    ],
+    "pairs": [
+      "scroll.pinned-chapters"
+    ]
+  },
+  {
+    "id": "layout.sub-sites",
+    "summary": "The home page is a list of drops or projects, and each one opens into its own small site with its own look, not a template product page.",
+    "how": "A numbered index in its own mono face, each item a different world. Build each sub-page from its own bank combination.",
+    "fits": [
+      "ecommerce-d2c",
+      "agency-studio",
+      "portfolio",
+      "fashion-beauty"
+    ],
+    "pairs": [
+      "move.collection-world"
+    ]
+  },
+  {
+    "id": "layout.one-ratio",
+    "summary": "Every image and block on the page shares one aspect ratio, so scrolling reads as a calm sequence of frames.",
+    "how": "Frames all at one ratio between corner-anchored type. Pick 4:5 or 3:2 for the whole page; crops are art-directed, never letterboxed.",
+    "fits": [
+      "food-drink",
+      "editorial",
+      "fashion-beauty",
+      "wellness",
+      "portfolio"
+    ],
+    "pairs": [
+      "hero.corner-anchored"
+    ]
+  },
+  {
+    "id": "layout.long-story",
+    "summary": "The page is a single illustrated or filmed story many screens long (20 to 50), scrubbed by scroll, with a link to read it without animation.",
+    "how": "52,000px page, a sticky WebGL stage, GSAP ScrollTrigger, a 'Read the story without animation' skip link at the top. Chapters change the ground colour.",
+    "fits": [
+      "portfolio",
+      "editorial",
+      "education-culture",
+      "brand-identity"
+    ],
+    "pairs": []
+  },
+  {
+    "id": "layout.demo-stage",
+    "summary": "Headline and one button centred, then a large stage with the real product UI working (scripted cursor or a short real capture); two or three scenes of the product at different scales.",
+    "fits": [
+      "saas",
+      "ai-product",
+      "mobile-app"
+    ]
+  },
+  {
+    "id": "layout.sticky-split",
+    "summary": "Two columns from the first screen: the product UI pinned on one side, short paragraphs scrolling on the other; each paragraph changes the UI's state. No full-width hero image.",
+    "fits": [
+      "saas",
+      "fintech",
+      "ai-product"
+    ],
+    "pairs": [
+      "nav.side-rail"
+    ]
+  },
+  {
+    "id": "layout.chapters",
+    "summary": "The page is four or five numbered chapters, each a full-height ground of its own colour with one job of the product at one scale. Works with fields or stack frames.",
+    "fits": [
+      "saas",
+      "product-launch",
+      "education-culture"
+    ],
+    "pairs": [
+      "frame.fields",
+      "frame.stack"
+    ]
+  },
+  {
+    "id": "layout.long-read",
+    "summary": "Reads like a well-set launch post: a big opening paragraph instead of a slogan, product screens inset as wide figures with captions, pull quotes from real users, one price at the end.",
+    "fits": [
+      "saas",
+      "ai-product",
+      "editorial",
+      "product-launch"
+    ],
+    "pairs": [
+      "frame.paper",
+      "nav.corners"
+    ]
+  },
+  {
+    "id": "layout.console-first",
+    "summary": "The first screen is a working terminal or editor the visitor can type into (or a real recorded session); the page continues as the output of that run. Dev tools and APIs only; monospace only inside the console.",
+    "fits": [
+      "saas",
+      "ai-product"
+    ]
+  },
+  {
+    "id": "layout.docs-index",
+    "summary": "One dense, beautifully typeset page: a section index on the left, content on the right, real code and tables inline. Feels like the product's best docs page, not a marketing site.",
+    "fits": [
+      "saas",
+      "fintech"
+    ],
+    "pairs": [
+      "nav.side-rail",
+      "frame.grid"
+    ]
+  },
+  {
+    "id": "layout.before-after",
+    "summary": "The page argues by comparison: each scene shows the old way and the way with the product, split by a scrubbed or draggable divider, or a toggle that flips the whole scene.",
+    "fits": [
+      "saas",
+      "ai-product",
+      "fintech"
+    ]
+  },
+  {
+    "id": "layout.use-case-switch",
+    "summary": "A short hero, then one big segmented control (roles, jobs or integrations) that swaps the whole product stage and its copy; the rest of the page stays short.",
+    "fits": [
+      "saas",
+      "fintech",
+      "ai-product",
+      "mobile-app"
+    ]
+  },
+  {
+    "id": "layout.big-numbers",
+    "summary": "Each section is led by one real figure from the product at display size (latency, rows, minutes saved) with the UI that makes it under it. Real or clearly sample data only; never a stat strip of three.",
+    "fits": [
+      "saas",
+      "fintech",
+      "ai-product",
+      "product-launch"
+    ]
+  },
+  {
+    "id": "layout.object-to-interface",
+    "summary": "a machined object from the product's data turns and lands on the real app screen; one idea per screen. Only when the brief asks for an Apple look (--apple).",
+    "fits": [
+      "saas",
+      "product-launch"
+    ],
+    "opt_in": "apple"
+  },
+  {
+    "id": "layout.field-guide",
+    "summary": "Group real specimens by a visitor question. Put a labelled example beside each answer.",
+    "fits": []
+  },
+  {
+    "id": "layout.task-path",
+    "summary": "Lead with the quickest useful task. Branch into detail, then reunite at the decision.",
+    "fits": []
+  },
+  {
+    "id": "layout.directory",
+    "summary": "Filter an index in place. Give each result its own address and preserve the return position.",
+    "fits": []
+  },
+  {
+    "id": "layout.itinerary",
+    "summary": "Use time or distance as the spine. Put access details at the point of choice.",
+    "fits": []
+  },
+  {
+    "id": "layout.proof-spine",
+    "summary": "A single record connects evidence, explanation and action.",
+    "how": "Place the object ID on a fixed reading axis. Use the remaining columns to show each consequence. Collapse to a repeated inline reference on mobile.",
+    "fits": [
+      "saas",
+      "docs",
+      "dashboard",
+      "fintech",
+      "professional-services"
+    ]
+  },
+  {
+    "id": "layout.contact-print",
+    "summary": "Let one oversized proof interrupt a sequence of related specimens.",
+    "how": "Start with a full field on the left and three cropped details on the right. Insert the selected full piece where the visitor chose it on touch.",
+    "fits": [
+      "portfolio",
+      "fashion-beauty",
+      "agency-studio",
+      "architecture",
+      "brand-identity"
+    ]
+  },
+  {
+    "id": "layout.dual-reading",
+    "summary": "Run two complementary accounts along one timeline.",
+    "how": "Pair a claim with its source, an interview with its object or a line of code with its output. In DOM order alternate related pairs. Fold into a single stream on the phone.",
+    "fits": [
+      "editorial",
+      "education-culture",
+      "nonprofit",
+      "ai-product"
+    ]
+  },
+  {
+    "id": "layout.counter",
+    "summary": "Share a single baseline across comparable objects and their running selection.",
+    "how": "Place the catalog on the long side of a counter and let the current order occupy the short return. On mobile link to a complete summary with a visible count.",
+    "fits": [
+      "food-drink",
+      "ecommerce-d2c",
+      "marketplace",
+      "event",
+      "hospitality"
+    ]
+  },
+  {
+    "id": "layout.cutaway",
+    "summary": "Reveal three useful scales of a single artifact.",
+    "how": "Start at silhouette, go close on a decisive detail and land on the full context. Anchor each caption to the same edge. Still mode presents a triptych.",
+    "fits": [
+      "product-launch",
+      "architecture",
+      "real-estate",
+      "game-entertainment",
+      "mobile-app"
+    ]
+  }
+]

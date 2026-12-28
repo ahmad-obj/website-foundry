@@ -1,0 +1,25 @@
+/* The default state exposes the result on short screens and with scripting off. */
+[data-track] { --progress:1 }
+[data-track][data-pinned] { height:210vh }
+[data-pinned] > [data-scene] { position:sticky; top:0; height:100vh; display:grid; place-items:center }
+[data-plate] { transform:translateY(calc(var(--progress) * -38px)) }
+[data-proof] { transform:translateY(calc(var(--progress) * 38px)) }
+[data-comparison] [data-after] { clip-path:inset(0 calc(100% - var(--split,50%)) 0 0) }
+[data-impression] [data-die] { transform:translateY(-22px) }
+[data-impression] [data-ink] { opacity:0 }
+[data-printed] [data-ink] { opacity:1 }
+[data-printed] [data-die] { transform:translateY(0) }
+@media (prefers-reduced-motion:no-preference) {
+  [data-impression] [data-die] { transition:transform 260ms cubic-bezier(.2,.8,.2,1) }
+  [data-printed] [data-die] { transition:transform 150ms cubic-bezier(.55,0,.85,.45) }
+  [data-printed] [data-ink] { transition:opacity 50ms 130ms }
+  /* For multi-document routes include this sheet in both same-origin pages. */
+  @view-transition { navigation:auto }
+  ::view-transition-old(root) { animation:foundry-out 140ms ease-in both }
+  ::view-transition-new(root) { animation:foundry-in 260ms cubic-bezier(.2,.72,.22,1) both }
+  @keyframes foundry-out { to { opacity:0 } }
+  @keyframes foundry-in { from { clip-path:inset(0 0 8% 0); opacity:.2 } }
+}
+@media (prefers-reduced-motion:reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation:none!important }
+}

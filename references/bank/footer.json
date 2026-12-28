@@ -1,0 +1,218 @@
+[
+  {
+    "id": "footer.under-reveal",
+    "summary": "The page lifts off a footer fixed behind it; a giant wordmark whose letters swell (wdth/wght) or lift near the pointer.",
+    "how": "Scroll reveal, then pointer; gsap.quickTo 0.5s.",
+    "fits": [
+      "brand-identity",
+      "event",
+      "saas",
+      "web3-crypto"
+    ]
+  },
+  {
+    "id": "footer.field",
+    "summary": "A slow shader or gradient field in the brand colours fills the last screen; links sit on it. Broad colour bands, never a glow, halo or soft orbs.",
+    "how": "Time: slow drift on a 20-40s loop, half resolution, pauses off screen.",
+    "fits": [
+      "ai-product",
+      "fintech",
+      "web3-crypto",
+      "wellness"
+    ]
+  },
+  {
+    "id": "footer.burst",
+    "summary": "Real product widgets (cards, prices, messages) burst out from one point just above the footer, then settle into a pile.",
+    "how": "Scroll-triggered once; stagger from center; back.out(1.4).",
+    "fits": [
+      "ecommerce-d2c",
+      "fintech",
+      "mobile-app",
+      "product-launch"
+    ],
+    "loud": true
+  },
+  {
+    "id": "footer.overscroll",
+    "summary": "Scrolling past the end keeps going and opens the product itself: the app screen scales up to fill the view.",
+    "how": "Scrubbed overscroll over 1.5-2 screens, ending held on the live product. Scrolling past the end of the page opens the app itself, so the last gesture of the page is the first gesture in the product.",
+    "fits": [
+      "ai-product",
+      "product-launch",
+      "saas"
+    ]
+  },
+  {
+    "id": "footer.live-demo",
+    "summary": "The last screen is the product working once more, short and interactive: type a prompt, flip a toggle, drag a slider.",
+    "how": "User input; responds in 120-300ms; no autoplay.",
+    "fits": [
+      "ai-product",
+      "fintech",
+      "game-entertainment",
+      "mobile-app",
+      "saas"
+    ]
+  },
+  {
+    "id": "footer.bookend",
+    "summary": "The signature object returns and finishes its story: the ink drop dries, the day goes dark, the watch stops at the hour.",
+    "how": "Scroll scrub tied to the hero's timeline, ending on a held frame.",
+    "fits": [
+      "editorial",
+      "education-culture",
+      "food-drink",
+      "game-entertainment",
+      "portfolio",
+      "product-launch",
+      "saas",
+      "wellness"
+    ]
+  },
+  {
+    "id": "footer.drawn-scene",
+    "summary": "A hand-drawn illustration draws itself in (path stroke), with one small looping character.",
+    "how": "Scroll-triggered draw over 1.5-2.5s, then a tiny idle loop (Lottie or CSS).",
+    "fits": [
+      "ecommerce-d2c",
+      "education-culture",
+      "food-drink"
+    ]
+  },
+  {
+    "id": "footer.big-ask",
+    "summary": "The footer is one huge action at display size (the email, Book a table, the date and a ticket button); the hover is the moment.",
+    "how": "Pointer only; no scroll effect at all.",
+    "fits": [
+      "agency-studio",
+      "event",
+      "fashion-beauty",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "footer.toy-pile",
+    "summary": "Draggable objects (letters of the name, product shapes) fall into the footer with gravity and can be thrown around. Objects only: never text tags or badges stamped at an angle.",
+    "how": "Physics on enter (Matter.js, or Draggable + inertia); sleeps when still.",
+    "fits": [
+      "agency-studio",
+      "brand-identity",
+      "ecommerce-d2c",
+      "food-drink",
+      "game-entertainment",
+      "mobile-app",
+      "web3-crypto"
+    ],
+    "loud": true
+  },
+  {
+    "id": "footer.index",
+    "summary": "A big-type index of every page or project; hovering a line shows a preview image that follows the cursor.",
+    "how": "Pointer; preview follows with a 0.15 lerp, 300ms crossfade.",
+    "fits": [
+      "agency-studio",
+      "ecommerce-d2c",
+      "editorial",
+      "fashion-beauty",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "footer.ticker",
+    "summary": "One or two slow marquees of the brand line or live items at display size, reversing direction with scroll velocity.",
+    "how": "Time + scroll velocity; never faster than 60px/s at rest.",
+    "fits": [
+      "brand-identity",
+      "event",
+      "fashion-beauty"
+    ]
+  },
+  {
+    "id": "footer.colophon",
+    "summary": "Static and well built: a ruled colophon (credits, typefaces, address, a few links) laid out like the back page of a book. Pays off only if its type and layout are as considered as the hero.",
+    "how": "None, or a hover underline only.",
+    "fits": [
+      "editorial",
+      "education-culture"
+    ]
+  },
+  {
+    "id": "footer.ascii-field",
+    "summary": "The last screen is the brand's name built out of moving text characters, a live field of glyphs in one colour that ripples and re-forms as the pointer passes.",
+    "how": "The wordmark sampled into a grid of glyphs (a ramp like ' .:-=+*#%@'), redrawn on a canvas each frame from a noise field plus pointer distance; one brand colour on black; 30fps is enough, pauses off screen. The site's own product (kinetic type) is the footer.",
+    "fits": [
+      "saas",
+      "ai-product",
+      "agency-studio",
+      "brand-identity",
+      "web3-crypto"
+    ]
+  },
+  {
+    "id": "footer.giant-wordmark-panel",
+    "summary": "The page ends on one rounded colour panel holding the brand's name as large as the screen allows, with links set small above it.",
+    "how": "A red rounded panel on black, wordmark at full width; or a full-width bold name at the foot over a saturated ground. The wordmark can rise letter by letter as it enters (line-mask, 900ms) or react to the pointer (axis or weight).",
+    "fits": [
+      "ecommerce-d2c",
+      "food-drink",
+      "portfolio",
+      "agency-studio",
+      "brand-identity",
+      "event"
+    ]
+  },
+  {
+    "id": "footer.handoff",
+    "summary": "End with the exact next step, expectations and an alternate contact route.",
+    "fits": []
+  },
+  {
+    "id": "footer.related",
+    "summary": "Offer the next relevant item and a return to the index.",
+    "fits": []
+  },
+  {
+    "id": "footer.proof-return",
+    "summary": "Return to the user's actual result with a next step.",
+    "how": "Summarize the selected example, link to edit and route to documentation or enrollment. When untouched show an honest starter action.",
+    "fits": [
+      "saas",
+      "ai-product",
+      "docs"
+    ]
+  },
+  {
+    "id": "footer.dispatch",
+    "summary": "Finish with a practical departure board.",
+    "how": "Show address, hours, travel and a usable map link in order. On phones make address copying easy. Include only confirmed information.",
+    "fits": [
+      "food-drink",
+      "local-service",
+      "hospitality",
+      "event"
+    ]
+  },
+  {
+    "id": "footer.last-frame",
+    "summary": "Close on a final cropped detail of the work.",
+    "how": "Repeat the first silhouette with a different scale or production state. Keep a plain text contact link and the next case accessible independently.",
+    "fits": [
+      "portfolio",
+      "brand-identity",
+      "fashion-beauty",
+      "agency-studio"
+    ]
+  },
+  {
+    "id": "footer.source-ledger",
+    "summary": "End with the people and material behind the work.",
+    "how": "Align each source with the part it supports. Provide return links to figures, a clear update date where available and one next action.",
+    "fits": [
+      "editorial",
+      "education-culture",
+      "nonprofit",
+      "professional-services"
+    ]
+  }
+]

@@ -1,0 +1,354 @@
+[
+  {
+    "id": "pattern.reactive-headline",
+    "summary": "Each hero char's colour or weight axis follows its distance to the pointer; no blurred glowing copy behind.",
+    "fits": [
+      "ai-product",
+      "saas",
+      "brand-identity",
+      "web3-crypto"
+    ]
+  },
+  {
+    "id": "pattern.cursor-demo",
+    "summary": "A real HTML rebuild of the product UI driven by a fake cursor on a GSAP timeline.",
+    "fits": [
+      "saas",
+      "ai-product",
+      "mobile-app",
+      "fintech"
+    ]
+  },
+  {
+    "id": "pattern.notification-corner",
+    "summary": "A small fixed pill shows one live event at a time; it expands into a list on hover.",
+    "fits": [
+      "saas",
+      "fintech",
+      "product-launch"
+    ]
+  },
+  {
+    "id": "pattern.image-hover-slide",
+    "summary": "On a large image a bar slides in from the bottom edge while the image scales slowly.",
+    "fits": [
+      "fashion-beauty",
+      "portfolio",
+      "agency-studio",
+      "food-drink"
+    ]
+  },
+  {
+    "id": "pattern.hold-to-act",
+    "summary": "The cursor becomes a ring with a label; holding fills it and triggers a committed action.",
+    "fits": [
+      "fashion-beauty",
+      "event",
+      "game-entertainment",
+      "product-launch"
+    ]
+  },
+  {
+    "id": "pattern.formations",
+    "summary": "One set of objects on a long pinned stage morphs between formations (scattered, ring, grid, stack, inside a device).",
+    "fits": [
+      "saas",
+      "ai-product",
+      "agency-studio",
+      "portfolio",
+      "product-launch"
+    ],
+    "how": "One set of ~60 poster planes in WebGL re-forms with scroll from a spinning ring to a wall, a tilted grid beside the headline, a scatter, then a side ring next to a category index whose arrow slides to the active word; Lenis glide ~500ms (lerp ~0.15), headline chars rise 45px on a 720ms spring with 19ms stagger and ~12% overshoot."
+  },
+  {
+    "id": "pattern.number-flip",
+    "summary": "Counters and prices roll digit by digit.",
+    "fits": [
+      "fintech",
+      "saas",
+      "event",
+      "ecommerce-d2c"
+    ],
+    "how": "Each digit a 900ms transform on cubic-bezier(0.22,0.68,0,1)."
+  },
+  {
+    "id": "pattern.intro-lands",
+    "summary": "Under 1.6s: a counter or the logo filling as progress, then the hero's split text arrives as the loader leaves.",
+    "fits": [
+      "agency-studio",
+      "portfolio",
+      "fashion-beauty",
+      "event"
+    ],
+    "how": "The mark draws itself, then flies to the nav corner (789ms power2.inOut) as the first formation arrives."
+  },
+  {
+    "id": "pattern.names-over-video",
+    "summary": "A short list of big names; hovering each crossfades a looping video behind it.",
+    "fits": [
+      "agency-studio",
+      "portfolio",
+      "fashion-beauty"
+    ],
+    "conflicts": [
+      {
+        "id": "footer.index",
+        "why": "the same hover-list idea twice"
+      }
+    ]
+  },
+  {
+    "id": "pattern.page-transitions",
+    "summary": "View Transitions: the outgoing heading lifts out while an accent panel wipes, the new heading arrives by line.",
+    "fits": [
+      "agency-studio",
+      "portfolio",
+      "fashion-beauty",
+      "editorial"
+    ]
+  },
+  {
+    "id": "pattern.screen-bend",
+    "summary": "Large media and project cards curve or bend at their top and bottom edges as they scroll, harder the faster you scroll, then settle flat.",
+    "how": "Scroll velocity (Lenis `velocity`) drives the curve: render the page through a full-screen WebGL `edge-bend-canvas` whose vertices bow at the top and bottom edges, or bend only the project media. Cheaper: an SVG filter or clip-path ellipse on the bottom edge. Max ~6% of the height, eased flat over 400ms when scrolling stops.",
+    "fits": [
+      "agency-studio",
+      "portfolio",
+      "brand-identity",
+      "product-launch"
+    ],
+    "conflicts": [
+      {
+        "id": "voice.still",
+        "why": "a still page has no scroll-driven motion"
+      }
+    ],
+    "loud": true
+  },
+  {
+    "id": "pattern.edge-warp",
+    "summary": "The top and bottom bands of the viewport blur (and slightly warp) what scrolls through them, so content seems to come out of and sink into fog.",
+    "how": "Fixed bands ~10-14vh at the top and bottom with a progressive backdrop-filter blur (stacked layers 2/4/8/16px, each masked by a linear-gradient), optional SVG feDisplacementMap for a glassy warp (thin displaced glass strips on all four edges). Or only the bottom band, under an island dock. Never over body text being read.",
+    "fits": [
+      "editorial",
+      "agency-studio",
+      "portfolio",
+      "education-culture",
+      "saas",
+      "ai-product"
+    ],
+    "loud": true
+  },
+  {
+    "id": "pattern.rainbow-type-in",
+    "summary": "A sentence types in letter by letter and each new letter arrives in a rainbow gradient colour that cools to the text colour.",
+    "how": "Split chars; each char's colour is a hue stepped along the line (hsl, 18-25deg per char), fades to the text colour over 600ms; 25-35ms per char. Once per page, near the end (FAQ answer, closing line).",
+    "fits": [
+      "agency-studio",
+      "portfolio",
+      "brand-identity",
+      "ai-product"
+    ],
+    "conflicts": [
+      {
+        "id": "voice.still",
+        "why": "a still page has no scroll-driven motion"
+      }
+    ],
+    "loud": true
+  },
+  {
+    "id": "pattern.scroll-image-swap",
+    "summary": "A pinned frame where one image replaces the next as you scroll, so the picture changes in place instead of the page moving.",
+    "how": "Pin a frame for n x 60vh; each step crossfades or clip-path wipes to the next image (500ms), caption swaps in sync. Background images crossfade 0.5s power2.out as each section takes over.",
+    "fits": [
+      "portfolio",
+      "fashion-beauty",
+      "agency-studio",
+      "ecommerce-d2c"
+    ]
+  },
+  {
+    "id": "pattern.menu-morph",
+    "summary": "The menu button changes shape and label with its own motion when opened (lines morph, label rolls, the button grows into the panel).",
+    "how": "Button scales into the menu panel with a shared-element morph (Flip), label rolls Menu to Close, 500-700ms on the site voice. The bottom-nav context label leaves in 0.3s power2.in on y and autoAlpha before the next one comes in.",
+    "fits": [
+      "portfolio",
+      "agency-studio",
+      "brand-identity",
+      "fashion-beauty"
+    ]
+  },
+  {
+    "id": "pattern.image-tilt",
+    "summary": "Photos and clips tip slightly in 3D toward the cursor and drift with it, like prints on a table you are leaning over.",
+    "how": "Each media piece rotates up to 6-10deg on X/Y from the pointer offset (gsap.quickTo, 0.6s, power3.out) and translates 10-30px; perspective 1000px. It is the image object that tilts, never a text label. Off on touch; reduced motion: still. Work cards travel on long, slow 3D moves under virtual scroll (3.3-5s, sine.inOut), every move continuous.",
+    "fits": [
+      "agency-studio",
+      "portfolio",
+      "fashion-beauty",
+      "event",
+      "ecommerce-d2c"
+    ]
+  },
+  {
+    "id": "pattern.components-assemble",
+    "summary": "The product's parts (cards, rings, readings, UI pieces) fly in from around the screen and click into place to form the product as you scroll.",
+    "how": "Elements start scattered with offset, scale 0.8 and opacity 0, then scrub into their slots over ~1 screen (power2.out), each with its own delay by distance from the centre. A widget burst is the reverse (out from a point).",
+    "fits": [
+      "wellness",
+      "saas",
+      "mobile-app",
+      "fintech",
+      "ai-product",
+      "product-launch"
+    ],
+    "pairs": [
+      "pattern.formations"
+    ]
+  },
+  {
+    "id": "pattern.liquid-field",
+    "summary": "A slow liquid distortion moves behind the type or images, like looking through water; the content stays sharp.",
+    "how": "A full-screen shader (domain-warped noise) at half resolution, 0.05-0.1 speed, brand colours as broad bands; or an SVG feTurbulence + feDisplacementMap on a background image. Never a glow or orbs; pauses off screen.",
+    "fits": [
+      "portfolio",
+      "agency-studio",
+      "wellness",
+      "ai-product",
+      "brand-identity"
+    ]
+  },
+  {
+    "id": "pattern.glass-refraction",
+    "summary": "A small control (dock, pill, strip) is made of glass that refracts the page beneath it, so content visibly bends as it passes under.",
+    "how": "SVG filter with feImage (a displacement map) + feDisplacementMap applied through backdrop-filter: url(#glass), plus a light saturate; suits an island dock, edge strips or a glass pill (blur 36px, saturate 1.4). Only on one small control, never on content panels (the glass-card slop look).",
+    "fits": [
+      "saas",
+      "portfolio",
+      "mobile-app",
+      "ai-product",
+      "wellness"
+    ]
+  },
+  {
+    "id": "pattern.chapter-labels",
+    "summary": "Beside a pinned object, a small icon and title for each chapter fade and slide in as the old one leaves, so the product explains itself one idea at a time.",
+    "how": "Label groups crossfade with a 20-40px vertical slide (400ms, power3.out) as each chapter's scroll range begins; the icon arrives 60ms before the title.",
+    "fits": [
+      "fintech",
+      "mobile-app",
+      "saas",
+      "web3-crypto"
+    ],
+    "pairs": [
+      "scroll.pinned-chapters"
+    ]
+  },
+  {
+    "id": "pattern.pixel-edge-shift",
+    "summary": "Where content meets the edge of the screen it breaks into a pixel stutter: rows shift sideways and the colours split, as if the signal is out of tune there, while the middle stays clean.",
+    "how": "Thin strips on the viewport edges filter what passes under them with an SVG feDisplacementMap fed by a stepped (blocky) noise image that changes a few times a second, plus a 1-2px RGB split. Keep it to 24-48px bands; reduced motion: off.",
+    "fits": [
+      "agency-studio",
+      "portfolio",
+      "game-entertainment",
+      "web3-crypto"
+    ],
+    "pairs": [
+      "pattern.edge-warp"
+    ]
+  },
+  {
+    "id": "pattern.selection",
+    "summary": "Show the direct consequence of selection beside the control.",
+    "fits": []
+  },
+  {
+    "id": "pattern.locator",
+    "summary": "Link index entries and figure labels in both directions.",
+    "fits": []
+  },
+  {
+    "id": "pattern.detail-loupe",
+    "summary": "A labeled inspection point shows a precise material detail.",
+    "how": "Use buttons over known coordinates on a contained image, plus a list below it. Update the crop and caption together. Never depend on pointer tracking or obscure the close control.",
+    "fits": [
+      "portfolio",
+      "ecommerce-d2c",
+      "fashion-beauty"
+    ]
+  },
+  {
+    "id": "pattern.changed-lines",
+    "summary": "A before and after view that calls out just the changed lines.",
+    "how": "Align unchanged context by a stable ID, label insertions and removals in words. Stack pairs on phones. Keep the complete original reachable.",
+    "fits": [
+      "saas",
+      "docs",
+      "ai-product"
+    ]
+  },
+  {
+    "id": "pattern.route-trace",
+    "summary": "Link stop names on an itinerary to a simplified route.",
+    "how": "Bind each stop to a real anchor. The current chapter highlights a numbered location. Remove interpolation when motion is reduced. Keep the underlying text directions.",
+    "fits": [
+      "event",
+      "hospitality",
+      "local-service"
+    ]
+  },
+  {
+    "id": "pattern.negative-space",
+    "summary": "Let a logo countershape reveal the next image.",
+    "how": "Use an SVG mask inside the artwork bounds. Widen the opening on the narrative beat over 420 ms. Keep the next image accessible in document order and skip the mask for reduced motion.",
+    "fits": [
+      "brand-identity",
+      "agency-studio",
+      "portfolio"
+    ],
+    "loud": true
+  },
+  {
+    "id": "pattern.rehearsal",
+    "summary": "Try a reversible operation on clearly labeled example data.",
+    "how": "Use the actual control component. Commit locally, show the changed field and offer reset. Keep simulated state isolated from real services.",
+    "fits": [
+      "saas",
+      "dashboard",
+      "mobile-app",
+      "fintech"
+    ]
+  },
+  {
+    "id": "pattern.cross-section",
+    "summary": "Reveal one layer at a time in an annotated cross-section.",
+    "how": "Link SVG groups to buttons in reading order. Expose the matching caption at once. Use a still numbered diagram for print and short screens.",
+    "fits": [
+      "product-launch",
+      "architecture",
+      "education-culture"
+    ]
+  },
+  {
+    "id": "pattern.print-proof",
+    "summary": "Switch a composition between display and physical print proportions.",
+    "how": "Use a native select for formats. Fit the art inside a constant-height work area, then update dimensions and crop notes. Keep text outside the clipped group.",
+    "fits": [
+      "editorial",
+      "brand-identity",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "pattern.shelf",
+    "summary": "Line up related choices on one shelf for rapid comparison.",
+    "how": "Reserve the same baseline for each object's bottom. Label differing scales. Use a list with the same attributes when the shelf would clip.",
+    "fits": [
+      "marketplace",
+      "ecommerce-d2c",
+      "fashion-beauty"
+    ]
+  }
+]

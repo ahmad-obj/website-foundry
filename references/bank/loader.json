@@ -1,0 +1,64 @@
+[
+  {
+    "id": "loader.logo-morph",
+    "summary": "A simple shape morphs into the logo (circle to cloud), then hands off into the hero. Under 1.6s, never a blank wait.",
+    "fits": [
+      "agency-studio",
+      "brand-identity",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "loader.word-cycle",
+    "summary": "The hero headline's key words cycle with a blur swap (prototypes, stories, products) as the intro, then rest.",
+    "fits": [
+      "portfolio",
+      "agency-studio",
+      "saas",
+      "ai-product"
+    ]
+  },
+  {
+    "id": "loader.name-build",
+    "summary": "On first visit the name assembles letter by letter at full width while the background moves through two or three brand colours; the last colour is the page's ground and the work slides up under the name.",
+    "how": "Giant bold grotesk, letters rise from a mask with ~40-60ms stagger (power3.out, 700ms each), the ground crossfades cream to brown to pink over ~1.8s, then the name shrinks into the header (FLIP, 800ms power3.inOut). Total under 2.5s; skipped on return visits (sessionStorage).",
+    "fits": [
+      "portfolio",
+      "agency-studio",
+      "brand-identity",
+      "fashion-beauty",
+      "event"
+    ]
+  },
+  {
+    "id": "loader.mark-made",
+    "summary": "The intro shows the logo being made in a design tool: anchor points appear, a cursor drags handles, the path fills, then the mark settles into the corner and the page starts.",
+    "how": "SVG path with visible anchor dots and handle lines animated by GSAP (points in 30ms stagger, handles swing 400ms back.out(1.4)), a fake cursor eases between points, fill wipes in 300ms, then the mark FLIPs to the nav. Under 2s. Pairs with hero.mark-being-made when the hero continues the edit.",
+    "fits": [
+      "portfolio",
+      "agency-studio",
+      "brand-identity",
+      "saas"
+    ],
+    "pairs": [
+      "hero.mark-being-made"
+    ]
+  },
+  {
+    "id": "loader.film-cut",
+    "summary": "The first seconds are a quick montage of the product's world, cut every few hundred milliseconds, under a small centred wordmark; the cuts slow down and land on the hero shot.",
+    "how": "One muted inline video (cuts at ~200-700ms, warm grade, shallow focus), the wordmark small and white in the centre throughout, cuts lengthen toward the end (an ease-out in edit rhythm), then the hero copy rises. Under 3 MB, poster frame first.",
+    "fits": [
+      "fashion-beauty",
+      "food-drink",
+      "event",
+      "ecommerce-d2c",
+      "game-entertainment"
+    ]
+  },
+  {
+    "id": "loader.none",
+    "summary": "Show usable content immediately.",
+    "fits": []
+  }
+]

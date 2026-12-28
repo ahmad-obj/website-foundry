@@ -1,0 +1,101 @@
+[
+  {
+    "id": "transition.heading-wipe",
+    "summary": "The outgoing heading lifts out while an accent panel wipes, then the new heading arrives by line.",
+    "fits": [
+      "fashion-beauty",
+      "portfolio",
+      "agency-studio"
+    ]
+  },
+  {
+    "id": "transition.mosaic",
+    "summary": "A section hands over to the next by breaking into a grid of coloured tiles that cascade in, cover the screen and fall away to reveal the next scene underneath.",
+    "how": "The chrome wordmark shatters into ~12x8 gradient tiles (sizes vary), which fill the screen in a diagonal cascade over ~1.2s of scroll (scrub), then clear row by row onto the white work list. Tiles carry the brand gradient, so the cut feels like the mark turning into the page.",
+    "fits": [
+      "agency-studio",
+      "brand-identity",
+      "event",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "transition.screen-to-device",
+    "summary": "As you scroll, the full-screen scene shrinks and bends into the screen of a phone (or laptop), and the page carries on inside the product.",
+    "how": "A full-bleed WebGL scene scales down while its corners round to the device radius and a phone frame fades up around it (scrub over ~1.5 screens, power2.inOut), then holds; the next chapter plays inside the phone. Shared-element thinking: the same pixels, never a cut. The intro lines arrive with blur 14px to 0, y 10px, 1386ms power3.out, 80ms stagger; figure labels fade in 305ms circ.out, 36ms stagger.",
+    "fits": [
+      "wellness",
+      "mobile-app",
+      "saas",
+      "ai-product",
+      "fintech"
+    ]
+  },
+  {
+    "id": "transition.cut",
+    "summary": "Use a direct change with consistent reading anchors.",
+    "fits": []
+  },
+  {
+    "id": "transition.match-axis",
+    "summary": "Maintain one fixed edge as the scene changes scale.",
+    "how": "Map the source crop to the destination bounding box. Hold one edge within a few pixels while translating and scaling for 360 ms. Replace directly on reduced motion or if the image is missing.",
+    "fits": [
+      "agency-studio",
+      "portfolio",
+      "architecture"
+    ]
+  },
+  {
+    "id": "transition.rule-to-axis",
+    "summary": "A separator becomes the axis of the next explanation.",
+    "how": "Draw the final axis in its own space, then expand from the shared edge over 240 ms. Show labels immediately. Use an ordinary rule when the chart is absent.",
+    "fits": [
+      "saas",
+      "fintech",
+      "editorial",
+      "dashboard"
+    ]
+  },
+  {
+    "id": "transition.dissolve-detail",
+    "summary": "Trade context for detail around a fixed landmark.",
+    "how": "Predecode the new image. Crossfade for 220 ms over a stable background without fading the text. Retain the old image if loading fails. Use a direct swap on reduced motion.",
+    "fits": [
+      "fashion-beauty",
+      "hospitality",
+      "product-launch"
+    ]
+  },
+  {
+    "id": "transition.depth-cut",
+    "summary": "A near object crosses the seam and reveals a new scene.",
+    "how": "Move a narrow cutout across the local image edge over 380 ms. Swap the rear layer at occlusion. Keep navigation above it. No inert overlay or pointer interception.",
+    "fits": [
+      "game-entertainment",
+      "event",
+      "brand-identity"
+    ],
+    "loud": true
+  },
+  {
+    "id": "transition.caption-carry",
+    "summary": "End one section on the precise words that begin the next.",
+    "how": "Use a single semantic caption on the boundary. Retain its baseline as the composition changes. No duplicate announcement, no forced scroll and no dependence on motion.",
+    "fits": [
+      "education-culture",
+      "editorial",
+      "nonprofit"
+    ]
+  },
+  {
+    "id": "transition.card-to-case",
+    "summary": "A selected thumbnail persists into its detail route.",
+    "how": "Name only the selected thumbnail and the destination figure. Wait for route data before committing. Reset the name on return. Use ordinary navigation where unsupported.",
+    "fits": [
+      "portfolio",
+      "marketplace",
+      "agency-studio"
+    ]
+  }
+]

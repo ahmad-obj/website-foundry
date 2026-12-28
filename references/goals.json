@@ -1,0 +1,13 @@
+{
+  "book": ["layout.itinerary", "layout.task-path", "hero.choice", "nav.landmarks", "signature.receipt", "pattern.selection", "footer.handoff", "type.humanist"],
+  "buy": ["layout.directory", "hero.lit-object", "hero.choice", "signature.comparison", "pattern.selection", "footer.related", "imagery.studio-lit"],
+  "inquire": ["layout.field-guide", "hero.specimen", "signature.annotation", "footer.handoff", "imagery.documentary", "type.humanist", "nav.landmarks"],
+  "learn": ["layout.field-guide", "layout.docs-index", "hero.evidence", "signature.annotation", "imagery.diagram", "pattern.locator", "nav.side-index", "type.text-serif"],
+  "try": ["layout.demo-stage", "layout.before-after", "hero.demo-centre", "signature.comparison", "footer.live-demo", "pattern.cursor-demo", "imagery.product-ui"],
+  "compare": ["layout.before-after", "layout.directory", "hero.choice", "signature.comparison", "pattern.selection", "frame.grid", "type.humanist"],
+  "explore": ["layout.one-ratio", "layout.sub-sites", "hero.names-over-video", "signature.object-per-item", "footer.index", "nav.corners", "imagery.documentary"],
+  "read": ["layout.long-read", "frame.paper", "nav.side-index", "scroll.native", "footer.colophon", "type.text-serif", "hero.specimen", "signature.annotation"],
+  "operate": ["layout.task-path", "hero.choice", "signature.receipt", "pattern.selection", "nav.landmarks", "cursor.native", "voice.measured", "type.humanist"],
+  "attend": ["layout.itinerary", "hero.evidence", "signature.receipt", "pattern.selection", "footer.big-ask", "nav.landmarks", "scroll.native"],
+  "support": ["layout.task-path", "hero.evidence", "signature.receipt", "imagery.documentary", "footer.handoff", "pattern.selection", "type.humanist"]
+}

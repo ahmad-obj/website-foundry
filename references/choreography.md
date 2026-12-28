@@ -1,0 +1,5 @@
+# Motion score
+
+Decide the actor, force, resistance, point of impact and lasting consequence. A generic switch between decorative states is a weak signature. Start from a strong resting pose. Use direct manipulation only when the visitor benefits from choosing a value or the brief calls for it. For those interactions offer taps or keys to reach useful endpoints. A mechanical impression, stamp or release may instead merit a single decisive action. Keep the main task immediate and independent of spectacle.
+
+Design the final frame first. Sketch a deliberate starting composition and check 25%, 50% and 75% for readability. Set pivot and crop relative to the object. Test reversal halfway, release outside, quick repeated input, focus and touch. Avoid any interruptible blank frame. Reduced motion gives the meaningful state instantly with no travel, inertia or pinned spacer. See motion.md for timing, implementation and additional patterns. For detailed sequences read [motion recipes](recipes.md).

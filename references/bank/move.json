@@ -1,0 +1,107 @@
+[
+  {
+    "id": "move.collection-world",
+    "summary": "A range you move through: numbered index of sub-pages, pannable field, names over video, wheel filmstrip.",
+    "fits": [
+      "ecommerce-d2c",
+      "fashion-beauty",
+      "portfolio",
+      "agency-studio"
+    ]
+  },
+  {
+    "id": "move.big-text-low-load",
+    "summary": "Few words per screen at huge size, one idea at a time.",
+    "fits": [
+      "saas",
+      "web3-crypto",
+      "fintech",
+      "ai-product"
+    ]
+  },
+  {
+    "id": "move.headline-object",
+    "summary": "A word or glyph that moves or swaps inside the h1.",
+    "fits": [
+      "ai-product",
+      "mobile-app",
+      "brand-identity"
+    ]
+  },
+  {
+    "id": "move.hand-made",
+    "summary": "Custom SVG drawings, characters, drawn underlines, a bookish touch.",
+    "fits": [
+      "food-drink",
+      "education-culture",
+      "ecommerce-d2c"
+    ]
+  },
+  {
+    "id": "move.toy-characters",
+    "summary": "Warm mascots, chunky tactile icons, toy towns.",
+    "fits": [
+      "food-drink",
+      "mobile-app",
+      "education-culture",
+      "game-entertainment"
+    ]
+  },
+  {
+    "id": "move.texture",
+    "summary": "Grain, mesh or halftone on display type and fields (grain alone loses).",
+    "fits": [
+      "brand-identity",
+      "editorial",
+      "agency-studio"
+    ]
+  },
+  {
+    "id": "move.studio-photo",
+    "summary": "High-contrast objects, B&W fashion, cut-outs.",
+    "fits": [
+      "product-launch",
+      "fashion-beauty",
+      "ecommerce-d2c"
+    ]
+  },
+  {
+    "id": "move.colour-per-item",
+    "summary": "The page or tile recolours per book, product or project.",
+    "fits": [
+      "editorial",
+      "portfolio",
+      "ecommerce-d2c"
+    ]
+  },
+  {
+    "id": "move.symbols-in-text",
+    "summary": "Small shapes, glyphs, app icons or client logos set inside display words and sentences (in a letter, between words, in pill chips); only verified marks on the wordmark.",
+    "how": "Inline SVG or img at cap height, vertically centred, brand colours; swap or wobble on hover, never tilted at rest.",
+    "fits": [
+      "agency-studio",
+      "portfolio",
+      "brand-identity",
+      "saas",
+      "ai-product",
+      "mobile-app",
+      "web3-crypto",
+      "product-launch"
+    ]
+  },
+  {
+    "id": "move.design-tool-hero",
+    "summary": "The hero shows the brand's own mark being made: vector handles, a cursor, a selection box editing the logo or headline live, or a design-tool dock on the page.",
+    "fits": [
+      "agency-studio",
+      "portfolio",
+      "saas",
+      "brand-identity"
+    ]
+  },
+  {
+    "id": "move.annotation",
+    "summary": "Place the explanation at the exact point of uncertainty.",
+    "fits": []
+  }
+]

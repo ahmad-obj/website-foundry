@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website Foundry v3"
+  short_description: "Choose Fast or Full, then design, build and verify a site"
+  default_prompt: "Use $website-foundry to turn my website brief into a researched, implemented and verified site."

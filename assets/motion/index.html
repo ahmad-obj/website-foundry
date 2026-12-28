@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ink studies · Foundry</title><link rel="stylesheet" href="./motion.css">
+<style>
+*{box-sizing:border-box}body{margin:0;font:1.15rem/1.4 system-ui;background:#fff8df;color:#171f2b}
+main{width:min(90%,64rem);margin:3rem auto}h1,h2{font-size:clamp(2rem,7vw,5rem);letter-spacing:-.055em;line-height:1;margin:0 0 1rem}
+section{margin:4rem auto}svg{width:100%;max-height:54vh;display:block}button,input{min-height:48px;font:inherit;vertical-align:middle;cursor:pointer}
+button{border:none;color:white;background:#172c76;padding:.6rem 1rem}button[aria-pressed=true]{background:#963021}
+[data-scene]{background:#172c76;color:#fff8df;padding:1rem}label{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+</style>
+<main><h1>Ink studies</h1><p>Two plates, one print. <a href="detail.html">Read the plate notes</a></p>
+<section data-impression><h2>01 / Pressure</h2>
+<svg viewBox="0 0 480 185" role="img" aria-label="A press stamps a red circle on paper">
+<rect x="70" y="64" width="340" height="120" fill="#ead9b2"/><circle data-ink cx="240" cy="124" r="55" fill="#d43513"/>
+<path data-die d="M100 22H380V64H100Z" fill="#172c76"/></svg>
+<button data-press aria-pressed="false">Apply pressure</button></section>
+<section data-track><div data-scene><h2>02 / Separate the plates</h2>
+<svg viewBox="0 0 480 315" role="img" aria-label="A red and an ivory printing plate separate">
+<circle data-proof fill="#e04320" cx="240" cy="155" r="110"/>
+<path data-plate fill="#fff8df" d="M130 155A110 110 0 0 1 350 155Z"/></svg></div></section>
+<section data-comparison><h2>03 / Overprint</h2>
+<svg viewBox="0 0 480 240" data-reveal role="img" aria-label="Slide to compare blue alone with the red overprint">
+<circle fill="#172c76" cx="185" cy="120" r="110"/>
+<g data-after><circle fill="#d43513" cx="295" cy="120" r="110"/><path fill="#261623" d="M240 24.737A110 110 0 0 1 240 215.263A110 110 0 0 1 240 24.737"/></g></svg>
+<label>Second ink <input data-split type="range" min="0" max="100" value="65"></label></section>
+<button id="notes" aria-expanded="false" aria-controls="note">Plate notes</button><p id="note" hidden>The overlapping inks form a darker third tone.</p></main>
+<script type="module">
+import {mountMotion,changeView} from './motion.js';
+mountMotion();
+const button=document.querySelector('#notes'), note=document.querySelector('#note');
+button.onclick=()=>changeView(()=>{note.hidden=!note.hidden;button.setAttribute('aria-expanded',String(!note.hidden))});
+</script></html>

@@ -1,0 +1,407 @@
+[
+  {
+    "id": "palette.paper-signal",
+    "summary": "Warm off-white, near-black ink, one signal orange used only on actions and the one thing the product is about. It is the most common AI pick, so use it only with a reason.",
+    "tokens": {
+      "ground": "#F2F0EA",
+      "surface": "#FFFFFF",
+      "ink": "#121211",
+      "muted": "#6B6A66",
+      "accent": "#FF4F00",
+      "onAccent": "#000000"
+    },
+    "fits": [
+      "saas",
+      "fintech",
+      "ai-product",
+      "product-launch",
+      "mobile-app",
+      "ecommerce-d2c"
+    ]
+  },
+  {
+    "id": "palette.bone-forest",
+    "summary": "Pale bone ground, green-black ink, a deep forest green for actions; acid lime only as a tiny highlight (a live dot, one word).",
+    "tokens": {
+      "ground": "#ECEEE6",
+      "surface": "#F7F8F3",
+      "ink": "#0F1A14",
+      "muted": "#5D6A61",
+      "accent": "#1F6F4A",
+      "accent2": "#C9F24A",
+      "onAccent": "#FFFFFF",
+      "onAccent2": "#000000"
+    },
+    "fits": [
+      "saas",
+      "fintech",
+      "ai-product",
+      "product-launch",
+      "mobile-app",
+      "wellness",
+      "food-drink"
+    ]
+  },
+  {
+    "id": "palette.graphite-lime",
+    "summary": "Neutral graphite (not navy, not blue-black), warm off-white ink, acid lime for actions and live states. Dev tools, infra, AI.",
+    "tokens": {
+      "ground": "#141413",
+      "surface": "#1E1E1C",
+      "ink": "#EDEDE6",
+      "muted": "#8D8C85",
+      "accent": "#D4FF3A",
+      "onAccent": "#000000"
+    },
+    "fits": [
+      "saas",
+      "ai-product",
+      "web3-crypto",
+      "game-entertainment"
+    ]
+  },
+  {
+    "id": "palette.cobalt-field",
+    "summary": "Mostly light, with whole sections as a saturated cobalt field in white type. The colour is the ground of a scene, not a button tint.",
+    "tokens": {
+      "ground": "#F4F5F8",
+      "field": "#2B3BFF",
+      "ink": "#0C0E14",
+      "onField": "#FFFFFF",
+      "muted": "#5E6372",
+      "accent": "#2B3BFF",
+      "onAccent": "#FFFFFF"
+    },
+    "fits": [
+      "saas",
+      "fintech",
+      "event",
+      "brand-identity"
+    ]
+  },
+  {
+    "id": "palette.sand-terracotta",
+    "summary": "Warm sand, brown-black ink, terracotta accent. Human, calm, unlike the usual cold SaaS page.",
+    "tokens": {
+      "ground": "#EBE1D2",
+      "surface": "#F5EFE6",
+      "ink": "#2A1F17",
+      "muted": "#675648",
+      "accent": "#C4532D",
+      "onAccent": "#000000"
+    },
+    "fits": [
+      "saas",
+      "fintech",
+      "education-culture",
+      "food-drink",
+      "wellness"
+    ]
+  },
+  {
+    "id": "palette.ice-red",
+    "summary": "Cool near-white, black ink, one hard red. Decisive and Swiss; red only on the action and the one alert.",
+    "tokens": {
+      "ground": "#F3F5F7",
+      "surface": "#FFFFFF",
+      "ink": "#0B0D10",
+      "muted": "#626973",
+      "accent": "#D40C1A",
+      "onAccent": "#FFFFFF"
+    },
+    "fits": [
+      "saas",
+      "fintech",
+      "ai-product",
+      "product-launch",
+      "mobile-app"
+    ]
+  },
+  {
+    "id": "palette.butter-black",
+    "summary": "A bright butter yellow carries the hero and one or two scenes; everything else is white and black. The action is black on yellow.",
+    "tokens": {
+      "ground": "#FFFDF6",
+      "field": "#FFE14D",
+      "ink": "#111111",
+      "muted": "#5C5A52",
+      "accent": "#111111",
+      "onAccent": "#FFFFFF",
+      "onField": "#000000"
+    },
+    "fits": [
+      "saas",
+      "mobile-app",
+      "product-launch",
+      "ecommerce-d2c",
+      "food-drink"
+    ]
+  },
+  {
+    "id": "palette.oxblood-night",
+    "summary": "A warm dark (deep oxblood-brown, not navy), cream ink, a hot coral-red accent. Dark without the usual blue-black.",
+    "tokens": {
+      "ground": "#1A1010",
+      "surface": "#241717",
+      "ink": "#F3E8E2",
+      "muted": "#A08F88",
+      "accent": "#E8553B",
+      "onAccent": "#000000"
+    },
+    "fits": [
+      "saas",
+      "fintech",
+      "ai-product",
+      "event"
+    ]
+  },
+  {
+    "id": "palette.mint-charcoal",
+    "summary": "Soft mint ground, charcoal-green ink, a clean emerald for actions. Money, health and ops tools that should feel safe.",
+    "tokens": {
+      "ground": "#E4F1EA",
+      "surface": "#F3F9F5",
+      "ink": "#12201A",
+      "muted": "#55665D",
+      "accent": "#0E9F6E",
+      "onAccent": "#000000"
+    },
+    "fits": [
+      "saas",
+      "fintech",
+      "wellness",
+      "mobile-app"
+    ]
+  },
+  {
+    "id": "palette.stone-violet",
+    "summary": "Grey stone ground, near-black ink, a deep ink violet used flat.",
+    "tokens": {
+      "ground": "#E8E6E1",
+      "surface": "#F4F3F0",
+      "ink": "#19181D",
+      "muted": "#5B5862",
+      "accent": "#4B2BD9",
+      "onAccent": "#FFFFFF"
+    },
+    "fits": [
+      "saas",
+      "ai-product",
+      "editorial",
+      "education-culture"
+    ]
+  },
+  {
+    "id": "palette.mono-data",
+    "summary": "Pure black and white chrome; the only colour on the page is the product's own data (charts, status, labels). Buttons are black.",
+    "tokens": {
+      "ground": "#FFFFFF",
+      "surface": "#F4F4F4",
+      "ink": "#0A0A0A",
+      "muted": "#6E6E6E",
+      "accent": "#0A0A0A",
+      "data": [
+        "#E5484D",
+        "#F5A524",
+        "#30A46C",
+        "#0091FF"
+      ],
+      "onAccent": "#FFFFFF"
+    },
+    "fits": [
+      "saas",
+      "fintech",
+      "ai-product"
+    ]
+  },
+  {
+    "id": "palette.night-amber",
+    "summary": "Warm brown-black ground, paper ink, amber for actions and highlights. Late-night tool feel without neon.",
+    "tokens": {
+      "ground": "#15120D",
+      "surface": "#201B14",
+      "ink": "#F5EBDD",
+      "muted": "#A39684",
+      "accent": "#FFB020",
+      "onAccent": "#000000"
+    },
+    "fits": [
+      "saas",
+      "ai-product",
+      "game-entertainment",
+      "food-drink"
+    ]
+  },
+  {
+    "id": "palette.rose-steel",
+    "summary": "Dusty rose ground, steel-blue-grey ink, a raspberry accent. Soft but grown-up; good for people tools, HR, scheduling.",
+    "tokens": {
+      "ground": "#F2E6E2",
+      "surface": "#FAF4F2",
+      "ink": "#232A31",
+      "muted": "#555D65",
+      "accent": "#D9465F",
+      "onAccent": "#000000"
+    },
+    "fits": [
+      "saas",
+      "fashion-beauty",
+      "wellness",
+      "mobile-app"
+    ]
+  },
+  {
+    "id": "palette.apple-grey",
+    "summary": "Neutral grays with action blue. Only when the brief asks for an Apple look (--apple).",
+    "tokens": {
+      "ground": "#F5F5F7",
+      "surface": "#FFFFFF",
+      "ink": "#1D1D1F",
+      "muted": "#6E6E73",
+      "accent": "#0071E3",
+      "onAccent": "#FFFFFF"
+    },
+    "fits": [
+      "saas",
+      "product-launch"
+    ],
+    "opt_in": "apple"
+  },
+  {
+    "id": "palette.lacquer-blush",
+    "summary": "Dark lacquer with blush paper and warm enamel. Keep photography warm and use coral for choices.",
+    "tokens": {
+      "ground": "#23121D",
+      "surface": "#351927",
+      "ink": "#FFECEB",
+      "muted": "#D6AFBB",
+      "accent": "#FF8266",
+      "onAccent": "#000000"
+    },
+    "fits": [
+      "fashion-beauty",
+      "brand-identity",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "palette.tile-ink",
+    "summary": "Glazed blue on cream. Reserve pepper red for stamps or filled controls.",
+    "tokens": {
+      "ground": "#F7F3DB",
+      "surface": "#FFFDF5",
+      "ink": "#102376",
+      "muted": "#414E79",
+      "accent": "#D93015",
+      "onAccent": "#FFFFFF"
+    },
+    "fits": [
+      "food-drink",
+      "hospitality",
+      "event"
+    ]
+  },
+  {
+    "id": "palette.pool-charcoal",
+    "summary": "Clear pool green and charcoal. Use a broad colored field to frame one operation.",
+    "tokens": {
+      "ground": "#B4F6EE",
+      "surface": "#DDFBF4",
+      "ink": "#122629",
+      "muted": "#335456",
+      "accent": "#1733AC",
+      "onAccent": "#FFFFFF"
+    },
+    "fits": [
+      "mobile-app",
+      "ai-product",
+      "saas"
+    ]
+  },
+  {
+    "id": "palette.clay-night",
+    "summary": "Dark clay with an amber highlight. Try raking light on wood and metal.",
+    "tokens": {
+      "ground": "#281712",
+      "surface": "#36221B",
+      "ink": "#F8E7D2",
+      "muted": "#D3B193",
+      "accent": "#F6AD36",
+      "onAccent": "#000000"
+    },
+    "fits": [
+      "architecture",
+      "hospitality",
+      "product-launch"
+    ]
+  },
+  {
+    "id": "palette.field-notes",
+    "summary": "Leaf paper and dense green ink. Let a specimen photograph bring the wider color range.",
+    "tokens": {
+      "ground": "#E5EBBD",
+      "surface": "#FBFAE8",
+      "ink": "#142720",
+      "muted": "#415536",
+      "accent": "#B73C1F",
+      "onAccent": "#FFFFFF"
+    },
+    "fits": [
+      "nonprofit",
+      "education-culture",
+      "editorial"
+    ]
+  },
+  {
+    "id": "palette.violet-sulfur",
+    "summary": "Deep violet and sulfur. Keep the bright field small to preserve hierarchy.",
+    "tokens": {
+      "ground": "#28164B",
+      "surface": "#372060",
+      "ink": "#F9EEFF",
+      "muted": "#CEBBE3",
+      "accent": "#E8F946",
+      "onAccent": "#000000"
+    },
+    "fits": [
+      "game-entertainment",
+      "event",
+      "brand-identity"
+    ]
+  },
+  {
+    "id": "palette.newsprint-red",
+    "summary": "Black on cool grey with a vermilion correction. Try aligned rules and full bleeds.",
+    "tokens": {
+      "ground": "#EAEAEA",
+      "surface": "#F9F9F9",
+      "ink": "#181818",
+      "muted": "#565656",
+      "accent": "#B81E19",
+      "onAccent": "#FFFFFF"
+    },
+    "fits": [
+      "editorial",
+      "professional-services",
+      "agency-studio"
+    ]
+  },
+  {
+    "id": "palette.carbon-apricot",
+    "summary": "Dark carbon with warm active marks. Pair state text with shape.",
+    "tokens": {
+      "ground": "#121A1D",
+      "surface": "#1B282E",
+      "ink": "#F5F5E8",
+      "muted": "#A9BBC0",
+      "accent": "#FFAC7C",
+      "onAccent": "#000000"
+    },
+    "fits": [
+      "dashboard",
+      "docs",
+      "fintech",
+      "web3-crypto"
+    ]
+  }
+]

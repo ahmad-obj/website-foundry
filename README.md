@@ -1,6 +1,8 @@
 # Website Foundry v3
 
-> **Find Website Foundry on Agensi:** [View the skill on Agensi →](https://www.agensi.io/skills/website-foundry)
+## 🚀 [GET WEBSITE FOUNDRY ON AGENSI →](https://www.agensi.io/skills/website-foundry)
+
+**Browse the skill, see its details, and get started on [Agensi](https://www.agensi.io/skills/website-foundry).**
 
 A Codex skill for taking a website brief through research, design, implementation and browser review. Start with a short prompt. Answer one batch of questions, then let the agent work through the site and its revisions.
 
